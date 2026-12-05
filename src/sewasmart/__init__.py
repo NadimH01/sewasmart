@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from sewasmart!")
+"""SewaSmart: rental price intelligence for Kuala Lumpur and Selangor."""
