@@ -224,7 +224,10 @@ __marimo__/
 
 # ===== SewaSmart project rules =====
 # Data: never in git (DVC will track it later)
-/data/
+/data/**
+!/data/**/
+!/data/**/*.dvc
+!/data/**/.gitignore
 
 # Secrets and credentials
 .env
